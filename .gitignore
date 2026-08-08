@@ -1,0 +1,15 @@
+## Ignore Visual Studio / .NET build artifacts and user settings
+
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Log files
+*.log
+
+# dotnet publish output
+publish/
